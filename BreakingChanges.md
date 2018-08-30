@@ -1,5 +1,11 @@
 ## Breaking Changes in v4.0.0
 
+### Types whose namespace have been changed
+
+#### from `LanguageServer.Client` to `LanguageServer.Parameters.Client`
+
+* `IdGenerator`
+
 ### Types whose members have been removed
 
 #### `LanguageServer.Parameters.TextDocument` namespace
