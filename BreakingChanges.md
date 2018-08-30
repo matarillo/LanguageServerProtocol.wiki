@@ -1,3 +1,32 @@
+## Breaking Changes in v4.0.0
+
+### Types whose members have been removed
+
+#### `LanguageServer.Parameters.TextDocument` namespace
+
+* `CompletionItem` ( `documentation` property, `deprecated` property, `preselect` property )
+
+### Types whose member types have been changed
+
+#### `LanguageServer.Parameters.General` namespace
+
+* `TextDocumentClientCapabilities` ( `hover` property, `signatureHelp` property )
+
+#### `LanguageServer.Parameters.TextDocument` namespace
+
+* `ParameterInformation` ( `documentation` property )
+* `SignatureInformation` ( `documentation` property )
+
+#### `LanguageServer.Server` namespace
+
+* `TextDocumentServiceTemplate` ( `Completion` method )
+
+#### `LanguageServer` namespace
+
+* `ServiceConnection` ( `Completion` method )
+
+----
+
 ## Breaking Changes in v3.0.0
 
 ### Types which have been removed
