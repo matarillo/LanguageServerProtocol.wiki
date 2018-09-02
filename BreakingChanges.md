@@ -1,3 +1,17 @@
+## Breaking Changes in v7.0.0
+
+### Types whose member types have been changed
+
+#### `LanguageServer.Server` namespace
+
+* `TextDocumentServiceTemplate` ( `DocumentSymbols` method )
+
+#### `LanguageServer` namespace
+
+* `ServiceConnection` ( `DocumentSymbols` method )
+
+----
+
 ## Breaking Changes in v6.0.0
 
 ### Types whose member types have been changed
