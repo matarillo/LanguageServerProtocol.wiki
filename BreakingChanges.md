@@ -1,3 +1,12 @@
+## Breaking Changes in v5.0.0
+
+### Types whose member types have been changed
+
+#### `LanguageServer.Parameters.General` namespace
+
+* `TextDocumentClientCapabilities` ( `documentSymbol` property )
+* `WorkspaceClientCapabilities` ( `symbol` property )
+
 ## Breaking Changes in v4.0.0
 
 ### Types whose namespace have been changed
